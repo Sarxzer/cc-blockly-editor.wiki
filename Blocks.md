@@ -39,11 +39,11 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 
 
 
-## Blocks
+## Base Blocks
 
 ### Logic
 | Name | Type | Description |
-|----------|------|-------------|
+|------|------|-------------|
 | `if <bool> do []` | Statement | Executes a block of code if a condition is true. |
 | `if <bool> do [] else []` | Statement | Executes a block of code if a condition is true; otherwise, executes another block of code. |
 | `if <bool> do [] elseif <bool> do []` | Statement | Executes a block of code if a condition is true; otherwise, executes another block of code if a different condition is true. |
@@ -56,7 +56,7 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 
 ### Loops
 | Name | Type | Description |
-|----------|------|-------------|
+|------|------|-------------|
 | `repeat <int> times []` | Statement | Repeats a block of code a specified number of times. |
 | `repeat ( while ¦ until ) <bool> do []` | Statement | Repeats a block of code while or until a condition is true. |
 | `count with <variable> from <int> to <int> by <float> do []` | Statement | Repeats a block of code a specified number of times, with an index variable. |
@@ -65,7 +65,7 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 
 ### Math
 | Name | Type | Description |
-|----------|------|-------------|
+|------|------|-------------|
 | `{123}` | Value | Represents a number. |
 | `<float> ( + ¦ - ¦ * ¦ / ¦ ^ ) <float>` | Value | Performs arithmetic operations on two values. |
 | `( square root ¦ absolute ¦ - ¦ Ln ¦ Log10 ¦ e^ ¦ 10^ ) <float>` | Value | Applies a mathematical function to a value. |
@@ -81,7 +81,7 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 
 ### Text
 | Name | Type | Description |
-|----------|------|-------------|
+|------|------|-------------|
 | `"{string}"` | Value | Represents a string. |
 | `¶ {string}` | Value | Represents a newline character. |
 | `create text with <strings>` | Value | Concatenates text values. |
@@ -99,7 +99,7 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 
 ### Lists
 | Name | Type | Description |
-|----------|------|-------------|
+|------|------|-------------|
 | `create list with <alls>` | Value | Creates a list with specified items. |
 | `create list with item <all> repeated <int> times` | Value | Creates a list with a repeated item. |
 | `length of <list>` | Value | Returns the number of items in a list. |
@@ -114,7 +114,7 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 
 ### Tables
 | Name | Type | Description |
-|----------|------|-------------|
+|------|------|-------------|
 | `Create table with keys <string> and values <all>` | Value | Creates a table with specified keys and values. |
 | `Get key <string> from table <table>` | Value | Retrieves a value from a table using a key. |
 | `Set key <string> in table <table> to <all>` | Statement | Sets a value in a table using a key. |
@@ -122,3 +122,59 @@ Here is a list of all the blocks in CC:BE. This list is not exhaustive, and will
 | `Get keys from table <table>` | Value | Retrieves all keys from a table. |
 | `Get values from table <table>` | Value | Retrieves all values from a table. |
 | `Get size of table <table>` | Value | Retrieves the number of key-value pairs in a table. |
+
+
+## ComputerCraft Blocks List
+
+### CC: Base
+| Name | Type | Description |
+|------|------|-------------|
+| `Wait <float> seconds` | Statement | Pauses the script for a specified amount of time. |
+| `Args` | Value | Returns the arguments passed to the script. |
+| `Get arg # <int>` | Value | Returns a specific argument passed to the script. |
+| `Amount of arguments` | Value | Returns the number of arguments passed to the script. |
+| `Print <string, number, boolean>` | Statement | Prints a value to the console. |
+| `Write <string, number, boolean>` | Statement | Writes a value to the console without a newline. |
+| `Read` | Value | Reads a line of input from the console. |
+| `Read and replace with <string>` | Value | Reads a line of input from the console and replaces it with a specified value. |
+| `To string: <all>` | Value | Converts a value to a string. |
+| `To number: <string>` | Value | Converts a string to a number. |
+| `Side ( front ¦ back ¦ left ¦ right ¦ top ¦ bottom )` | Value | Represents a side of the computer. |
+
+### CC: Turtle
+| Name | Type | Description |
+|------|------|-------------|
+| `Move ( forward ¦ back ¦ up ¦ down ¦ left ¦ right ) <int> times` | Statement | Moves the turtle in a specified direction a specified number of times. |
+| `Select slot # <int>` | Statement | Selects a slot in the turtle's inventory. |
+| `Attack ( forward ¦ up ¦ down )` | Statement | Attacks entities in a specified direction. |
+| `Build ( forward ¦ up ¦ down )` | Statement | Places a block in a specified direction. |
+| `Dig ( forward ¦ up ¦ down )` | Statement | Digs a block in a specified direction. |
+| `Is there a block ( forward ¦ up ¦ down )` | Value | Checks if there is a block in a specified direction. |
+| `Compare ( forward ¦ up ¦ down ) to inventory` | Value | Compares a block in a specified direction to the turtle's inventory. |
+| `Drop ( forward ¦ up ¦ down ) <int> items` | Statement | Drops items from the turtle's inventory in a specified direction. |
+| `Compare selected slot to slot #<int>` | Value | Compares the selected slot to a specified item. |
+| `Attempt to craft <int> items` | Statement | Attempts to craft a specified number of items. |
+| `Equip selected slot to ( left ¦ right )` | Statement | Equips the selected slot to the left or right side of the turtle. |
+| `Get fuel level` | Value | Returns the current fuel level of the turtle. |
+| `Get fuel limit` | Value | Returns the maximum fuel level of the turtle. |
+| `Get ( some ¦ all ) details of item in slot #<int>` | Value | Returns details of the item in the selected slot. |
+| `Get selected slot` | Value | Returns the selected slot number. |
+| `Inspect the block ( forward ¦ up ¦ down )` | Value | Inspects a block in a specified direction. |
+| `Refuel, consume at most <int> items` | Statement | Refuels the turtle using items from its inventory. |
+| `Is selected slot combustible` | Value | Checks if the item in the selected slot is combustible. |
+| `Suck item from ( forward ¦ up ¦ down )` | Statement | Sucks an item from a block in a specified direction. |
+| `Transfer item to ( forward ¦ up ¦ down )` | Statement | Move an item from the selected slot to another one. |
+
+### CC: Filesystem
+
+### CC: Disk
+
+### CC: HTTP
+
+### CC: Peripherals
+
+### CC: Redstone
+
+### CC: Rednet
+
+## Variables and Functions
