@@ -7,17 +7,17 @@ This page contains a list of all ComputerCraft: Base blocks.
 ### CC: Base
 | Name | Type | Description |
 |------|------|-------------|
-| `Wait <time> seconds` | Statement | Pauses the script for a specified amount of time. |
-| `Args` | Value | Returns the arguments passed to the script. |
-| `Get arg # <int>` | Value | Returns a specific argument passed to the script. |
-| `Amount of arguments` | Value | Returns the number of arguments passed to the script. |
-| `Print <string, number, boolean>` | Statement | Prints a value to the console. |
-| `Write <string, number, boolean>` | Statement | Writes a value to the console without a newline. |
-| `Read` | Value | Reads a line of input from the console. |
-| `Read and replace with <string>` | Value | Reads a line of input from the console and replaces it with a specified value. |
-| `To string: <all>` | Value | Converts a value to a string. |
-| `To number: <string>` | Value | Converts a string to a number. |
-| `Side ( front ¦ back ¦ left ¦ right ¦ top ¦ bottom )` | Value | Represents a side of the computer. |
+| [`Wait <time> seconds`](#wait-time-seconds) | Statement | Pauses the script for a specified amount of time. |
+| [`Args`](#args) | Value | Returns the arguments passed to the script. |
+| [`Get arg # <int>`](#get-arg--int) | Value | Returns a specific argument passed to the script. |
+| [`Amount of arguments`](#amount-of-arguments) | Value | Returns the number of arguments passed to the script. |
+| [`Print <string, number, boolean>`](#print-string-number-boolean) | Statement | Prints a value to the console. |
+| [`Write <string, number, boolean>`](#write-string-number-boolean) | Statement | Writes a value to the console without a newline. |
+| [`Read`](#read) | Value | Reads a line of input from the console. |
+| [`Read and replace with <string>`](#read-and-replace-with-string) | Value | Reads a line of input from the console and replaces it with a specified value. |
+| [`To string: <all>`](#to-string-all) | Value | Converts a value to a string. |
+| [`To number: <string>`](#to-number-string) | Value | Converts a string to a number. |
+| [`Side ( front ¦ back ¦ left ¦ right ¦ top ¦ bottom )`](#side--front-¦-back-¦-left-¦-right-¦-top-¦-bottom) | Value | Represents a side of the computer. |
 
 ## `Wait <time> seconds`
 Pauses the script for a specified amount of time.
@@ -112,6 +112,3 @@ Represents a side of the computer.
 
 - **Returns**
   - `string` The side of the computer. Possible values are `front`, `back`, `left`, `right`, `top`, and `bottom`.
-
-
-[]: # Path: wiki/blocks/ccfs.md
